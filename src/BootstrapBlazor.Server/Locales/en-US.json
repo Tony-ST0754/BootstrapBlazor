@@ -526,6 +526,7 @@
     "CacheListValue": "Value"
   },
   "BootstrapBlazor.Server.Components.Pages.Chats": {
+    "ChatError": "Unable to get a response from Azure OpenAI. Check the AzureOpenAIOption configuration and service availability, then consult the server logs for details.",
     "ChatInfo": "Due to the lack of free interfaces in GPT, the number of experiences has been <b>{1}</b> times, and the current number is <b>{0}</b>",
     "ChatNormalIntro": "Chat dialog by calling <code>IAzureOpenAIService</code> service method <code>GetChatCompletionsAsync</code>",
     "ChatNormalTitle": "Azure OpenAI",
@@ -6084,11 +6085,18 @@
     "TransitionsTitle": "Transition effect"
   },
   "BootstrapBlazor.Server.Components.Samples.Translators": {
+    "TranslatorsAutoDetect": "Auto detect",
     "TranslatorsDescription": "Converts characters or letters of a source language to the corresponding characters or letters of a target language.",
+    "TranslatorsFailed": "Translation failed. Check the server logs.",
+    "TranslatorsFrom": "From",
+    "TranslatorsInput": "Text to translate",
+    "TranslatorsInputRequired": "Enter text to translate.",
     "TranslatorsInjectService": "Inject Service",
     "TranslatorsNormalIntro": "Call <code>TranslateAsync</code> method for convert target language",
     "TranslatorsNormalTitle": "Basic usage",
+    "TranslatorsOutput": "Translated text",
     "TranslatorsTitle": "Azure Translator",
+    "TranslatorsTo": "To",
     "TranslatorsTranslate": "Translate"
   },
   "BootstrapBlazor.Server.Components.Samples.TreeViews": {
