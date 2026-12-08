@@ -22,7 +22,7 @@
   <ItemGroup>
     <PackageReference Include="BootstrapBlazor.AntDesignIcon" Version="11.0.0" />
     <PackageReference Include="BootstrapBlazor.Authenticator" Version="11.0.1" />
-    <PackageReference Include="BootstrapBlazor.AzureOpenAI" Version="11.0.1" />
+    <PackageReference Include="BootstrapBlazor.AzureOpenAI" Version="11.0.3" />
     <PackageReference Include="BootstrapBlazor.AzureTranslator" Version="11.0.2" />
     <PackageReference Include="BootstrapBlazor.BaiduSpeech" Version="11.0.1" />
     <PackageReference Include="BootstrapBlazor.BaiduOcr" Version="11.0.1" />
@@ -35,7 +35,7 @@
     <PackageReference Include="BootstrapBlazor.CodeEditor" Version="11.0.1" />
     <PackageReference Include="BootstrapBlazor.Dock" Version="11.0.1" />
     <PackageReference Include="BootstrapBlazor.DockView" Version="11.0.2" />
-    <PackageReference Include="BootstrapBlazor.Dom2Image" Version="11.0.6" />
+    <PackageReference Include="BootstrapBlazor.Dom2Image" Version="11.0.8" />
     <PackageReference Include="BootstrapBlazor.DriverJs" Version="11.0.3" />
     <PackageReference Include="BootstrapBlazor.ElementIcon" Version="11.0.0" />
     <PackageReference Include="BootstrapBlazor.EmbedPDF" Version="11.0.5" />
@@ -88,7 +88,7 @@
     <PackageReference Include="BootstrapBlazor.Vditor" Version="11.0.1" />
     <PackageReference Include="BootstrapBlazor.VideoPlayer" Version="11.0.1" />
     <PackageReference Include="BootstrapBlazor.WinBox" Version="11.0.1" />
-    <PackageReference Include="Longbow.Logging" Version="11.0.0" />
+    <PackageReference Include="Longbow.Logging" Version="11.0.1" />
     <PackageReference Include="Longbow.Modbus" Version="11.0.0" />
     <PackageReference Include="Longbow.Sockets" Version="11.0.0" />
     <PackageReference Include="Longbow.Tasks" Version="11.0.0" />
